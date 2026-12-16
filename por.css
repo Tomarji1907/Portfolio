@@ -2801,3 +2801,387 @@ footer > span {
     overflow: hidden;
   }
 }
+
+/* =========================================
+   INTERNSHIP EXPERIENCE SECTION
+========================================= */
+
+.internship-card {
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  align-items: start;
+  gap: 35px;
+
+  padding: 32px;
+
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 22px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255,255,255,0.045),
+      rgba(255,255,255,0.015)
+    );
+
+  box-shadow: 0 15px 45px rgba(0,0,0,0.12);
+}
+
+/* LEFT SIDE */
+
+.internship-info {
+  min-width: 0;
+}
+
+.internship-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  padding: 9px 14px;
+
+  border: 1px solid rgba(139,124,255,0.25);
+  border-radius: 30px;
+
+  color: var(--accent, #a99cff);
+  background: rgba(139,124,255,0.10);
+
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.internship-info h3 {
+  margin: 19px 0 12px;
+
+  font-size: 27px;
+  line-height: 1.3;
+}
+
+.internship-duration {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  margin: 13px 0 18px;
+
+  color: var(--muted, #aaa);
+  font-size: 13px;
+}
+
+.internship-duration i {
+  color: var(--accent, #a99cff);
+}
+
+.internship-description {
+  margin-bottom: 25px;
+
+  color: var(--muted, #aaa);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* PROJECT WORK */
+
+.internship-work {
+  margin-top: 25px;
+}
+
+.internship-work h4,
+.internship-learnings h4 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-bottom: 19px;
+
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.internship-work h4 i,
+.internship-learnings h4 i {
+  color: var(--accent, #a99cff);
+}
+
+.internship-work-item {
+  display: grid;
+  grid-template-columns: 42px 1fr;
+  align-items: start;
+  gap: 13px;
+
+  margin-bottom: 20px;
+}
+
+.internship-work-icon {
+  display: grid;
+  place-items: center;
+
+  width: 42px;
+  height: 42px;
+
+  border: 1px solid rgba(139,124,255,0.20);
+  border-radius: 12px;
+
+  color: var(--accent, #a99cff);
+  background: rgba(139,124,255,0.09);
+
+  font-size: 16px;
+}
+
+.internship-work-item h5 {
+  margin: 2px 0 7px;
+
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text, #fff);
+}
+
+.internship-work-item p {
+  margin: 0;
+
+  color: var(--muted, #aaa);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* SKILLS */
+
+.internship-learnings {
+  margin-top: 27px;
+  padding-top: 22px;
+
+  border-top: 1px solid rgba(255,255,255,0.09);
+}
+
+.internship-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.internship-tech span {
+  display: inline-flex;
+  align-items: center;
+
+  padding: 8px 12px;
+
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 30px;
+
+  color: var(--muted, #bbb);
+  background: rgba(255,255,255,0.035);
+
+  font-size: 10px;
+  font-weight: 600;
+
+  transition: 0.25s ease;
+}
+
+.internship-tech span:hover {
+  color: var(--accent, #a99cff);
+  border-color: rgba(139,124,255,0.4);
+  background: rgba(139,124,255,0.08);
+}
+
+/* RIGHT SIDE */
+
+.internship-certificate-side {
+  width: 100%;
+  min-width: 0;
+  position: sticky;
+  top: 100px;
+}
+
+.certificate-preview-wrap {
+  width: 100%;
+  overflow: hidden;
+
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 16px;
+
+  background: rgba(255,255,255,0.025);
+}
+
+.certificate-preview-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+
+  padding: 15px 17px;
+
+  border-bottom: 1px solid rgba(255,255,255,0.09);
+
+  color: var(--muted, #bbb);
+
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.certificate-preview-heading span:first-child {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.certificate-preview-heading i {
+  color: var(--accent, #a99cff);
+  font-size: 14px;
+}
+
+.certificate-preview-tag {
+  padding: 5px 9px;
+
+  border-radius: 20px;
+
+  color: var(--accent, #a99cff);
+  background: rgba(139,124,255,0.10);
+
+  font-size: 9px;
+}
+
+/* CERTIFICATE IMAGE */
+
+.certificate-image-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  padding: 12px;
+
+  background: #111;
+}
+
+.certificate-image {
+  display: block;
+
+  width: 100%;
+  height: 340px;
+
+  object-fit: contain;
+  object-position: center;
+
+  border-radius: 8px;
+}
+
+/* CAPTION */
+
+.certificate-caption {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  margin-top: 17px;
+
+  color: var(--muted, #aaa);
+  font-size: 12px;
+}
+
+.certificate-caption i {
+  color: var(--accent, #a99cff);
+}
+
+/* VIEW CERTIFICATE BUTTON */
+
+.certificate-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  width: 100%;
+
+  margin-top: 17px;
+  padding: 13px 18px;
+
+  text-decoration: none;
+  text-align: center;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  transition: transform 0.25s ease;
+}
+
+.certificate-link:hover {
+  transform: translateY(-3px);
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+
+  .internship-card {
+    grid-template-columns: 1fr 0.85fr;
+    gap: 23px;
+    padding: 25px;
+  }
+
+  .certificate-image {
+    height: 290px;
+  }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 750px) {
+
+  .internship-card {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 22px;
+  }
+
+  .internship-certificate-side {
+    position: static;
+  }
+
+  .certificate-image {
+    height: 320px;
+  }
+
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+
+  .internship-card {
+    padding: 17px;
+    border-radius: 16px;
+  }
+
+  .internship-info h3 {
+    font-size: 22px;
+  }
+
+  .internship-work-item {
+    grid-template-columns: 36px 1fr;
+    gap: 10px;
+  }
+
+  .internship-work-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 14px;
+  }
+
+  .internship-work-item p {
+    font-size: 11px;
+  }
+
+  .certificate-image {
+    height: 250px;
+  }
+
+  .certificate-preview-heading {
+    padding: 12px;
+    font-size: 9px;
+  }
+
+}
