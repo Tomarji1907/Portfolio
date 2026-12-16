@@ -1,8 +1,4 @@
-/* =========================================
-   YASH TOMAR — PORTFOLIO INTERACTIONS
-========================================= */
 
-/* Floating background particles */
 const particleContainer = document.getElementById("particles");
 
 if (particleContainer) {
